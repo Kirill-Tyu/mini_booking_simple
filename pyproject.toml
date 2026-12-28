@@ -1,0 +1,19 @@
+[project]
+name = "mini-booking-simple"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "kirill tyu", email = "kirill.tyu2015@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "mypy>=2.5.0",
+]
+
+[project.scripts]
+mini-booking-simple = "mini_booking_simple:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
